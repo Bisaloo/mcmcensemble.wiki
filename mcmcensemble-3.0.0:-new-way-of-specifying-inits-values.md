@@ -1,5 +1,5 @@
 In previous mcmcensemble versions, the starting values of the various were
-drawn from an uniform distribution whose bounds were determined by the values
+drawn from a uniform distribution whose bounds were determined by the values
 of `lower.inits` and `upper.inits`.
 
 In this new version, the user is in charge of providing a matrix (or a
